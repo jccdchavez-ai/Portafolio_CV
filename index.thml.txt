@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Preferencia 1: Diseño responsivo para una visualización perfecta en móviles y escritorio -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Hub Profesional - Julio César Chávez Díaz</title>
+    
+    <!-- Preferencia 2: SEO y Metadatos para una vista previa profesional en WhatsApp y LinkedIn -->
+    <meta name="description" content="Estratega Visual Senior con 30 años de trayectoria. Especialista en Visualización 3D y Retail Design.">
+    <meta property="og:title" content="Julio César Chávez | Hub Profesional">
+    <meta property="og:description" content="Consultoría Estratégica, Book de Proyectos y CV 2026.">
+    <meta property="og:type" content="website">
+    
+    <!-- Carga de fuentes y estilos externos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Framework CSS para diseño ágil y moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        :root {
+            --black: #000000;
+            --gray: #1a1a1a;
+            --accent: #ffffff;
+            --primary: #d4af37; /* Tono dorado para elegancia senior */
+        }
+
+        body {
+            background-color: var(--black);
+            font-family: 'Open Sans', sans-serif;
+            color: var(--accent);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hub-container {
+            width: 100%;
+            max-width: 480px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .logo-placeholder {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 56px;
+            font-weight: 700;
+            letter-spacing: -3px;
+            margin-bottom: 20px;
+            color: var(--accent);
+            display: inline-block;
+            border-bottom: 2px solid var(--primary);
+            line-height: 1;
+            padding-bottom: 5px;
+        }
+
+        .brand-font { font-family: 'Montserrat', sans-serif; }
+
+        .link-card {
+            background-color: var(--gray);
+            border: 1px solid #333;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.25rem;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .link-card:hover {
+            background-color: var(--accent);
+            color: var(--black);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.1);
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-in {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        .divider {
+            height: 1px;
+            width: 50px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            margin: 30px auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hub-container animate-in">
+    <!-- Encabezado con Identidad Visual -->
+    <div class="profile-header mb-16">
+        <div class="logo-placeholder">JCCh</div>
+        <h1 class="font-bold text-2xl uppercase tracking-[6px] mb-3 brand-font">Julio César Chávez</h1>
+        <p class="text-[12px] text-gray-500 tracking-[3px] uppercase font-light italic">Estrategia Visual & Retail Design 3D</p>
+        <div class="divider"></div>
+    </div>
+
+    <!-- Lista de Enlaces Estratégicos -->
+    <div class="links-wrapper flex flex-col gap-5">
+        
+        <!-- Enlace al Book Maestro en Google Drive -->
+        <a href="https://drive.google.com/file/d/1QUIZqXuB3tYAvogZL_devrRlUYfy6g2m/view?usp=drivesdk" class="link-card" target="_blank">
+            <i class="fa-solid fa-bolt-lightning"></i>
+            Book Maestro Interactivo
+        </a>
+
+        <!-- Enlace al CV 2026 en Google Drive -->
+        <a href="https://drive.google.com/file/d/1axlXnnwaJKfiHXEbpk69cYFiXMvzqLjc/view?usp=drive_link" class="link-card" target="_blank">
+            <i class="fa-solid fa-file-invoice"></i>
+            Currículum Vitae 2026
+        </a>
+
+        <!-- Enlace al Perfil de LinkedIn -->
+        <a href="https://www.linkedin.com/in/julio-cesar-chavez-diaz-1776a1205/" class="link-card" target="_blank">
+            <i class="fa-brands fa-linkedin-in"></i>
+            Perfil Profesional LinkedIn
+        </a>
+
+        <!-- Enlace Directo a WhatsApp -->
+        <a href="https://wa.me/525576573447" class="link-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            Contacto Directo WhatsApp
+        </a>
+
+    </div>
+
+    <!-- Cierre de Marca Personal -->
+    <div class="footer mt-20 text-[9px] text-gray-600 tracking-[4px] uppercase leading-loose">
+        Estratega Visual Senior<br>
+        30 Años de Trayectoria Profesional<br>
+        México | MMXXVI
+    </div>
+</div>
+
+</body>
+</html>
